@@ -55,11 +55,11 @@ if analyze:
             else:
                 st.markdown("## Analysis")
                 left, middle, right = st.columns(3)
-                left.metric("Semantic similarity", f"{result.similarity * 100:.1f}%")
+                left.metric("Semantic similarity", f"{max(0.0, min(1.0, result.similarity)) * 100:.1f}%")
                 middle.metric("Matching listed skills", len(result.matching_skills))
                 right.metric("Potential skill gaps", len(result.missing_skills))
                 st.progress(max(0.0, min(1.0, result.similarity)))
-                st.caption("The percentage is cosine similarity rescaled for display, not a probability, candidate ranking, or hiring recommendation.")
+                st.caption("The percentage is cosine similarity clipped to a 0–100 display range, not a probability, candidate ranking, or hiring recommendation.")
 
                 st.markdown("### Skills detected in both documents")
                 st.write(" · ".join(result.matching_skills) if result.matching_skills else "No shared terms from the current skill vocabulary were detected.")
