@@ -22,11 +22,11 @@ I'm an aspiring AI and Robotics Engineer with an intermediate programming backgr
 
 | Project | What it demonstrates |
 |---|---|
-| [J.A.R.V.I.S. — Emergency AI Assistance](https://github.com/VishalTiwari2808/J.A.R.V.I.S-Emergency-AI-Assistance.) | My AI-assistance project; see its repository for the current implementation and documentation |
+| [CareerLens AI — Resume & Job Matcher](projects/careerlens-ai/) | NLP-powered semantic matching, skill overlap analysis, PDF text extraction, Streamlit UI, and unit tests |\n| [J.A.R.V.I.S. — Emergency AI Assistance](https://github.com/VishalTiwari2808/J.A.R.V.I.S-Emergency-AI-Assistance.) | My AI-assistance project; see its repository for the current implementation and documentation |
 | [Perceptron: AND Gate](projects/perceptron-and-gate/) | A from-scratch machine-learning exercise using Python |
 | [Rule-Based Python Assistant](projects/rule-based-python-assistant/) | A small interactive command-line assistant built with Python |
 
-## Blog & Learning Notes
+## AI Project Spotlight\n\n[CareerLens AI](projects/careerlens-ai/) uses a pretrained Sentence Transformers model to compare resume and job-description meaning, then shows detected skill overlap and potential gaps. It is an educational decision-support prototype, not an automated hiring tool.\n\n## Blog & Learning Notes
 
 - [Learning My First Perceptron: Teaching Python the AND Gate](blog/learning-my-first-perceptron.md)
 
