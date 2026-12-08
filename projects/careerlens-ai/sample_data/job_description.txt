@@ -1,0 +1,12 @@
+Junior AI / Machine Learning Engineer
+
+We are looking for a curious engineer with practical Python programming skills and an interest in machine learning.
+
+Responsibilities:
+- Build and evaluate machine learning prototypes.
+- Work with data analysis and model evaluation.
+- Explore natural language processing and computer vision applications.
+- Collaborate using Git and communicate technical findings.
+
+Useful skills:
+Python, machine learning, deep learning, SQL, Git, scikit-learn, PyTorch, data analysis, REST API, Docker.
