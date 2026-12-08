@@ -15,7 +15,9 @@ def extract_skills(text: str) -> list[str]:
     normalized = text.lower()
     found = []
     for skill in SKILL_TERMS:
-        pattern = rf"(?<![\w+#.]){re.escape(skill.lower())}(?![\w+#.])"
+        # Word boundaries prevent partial matches (for example, pythonic),
+        # while allowing punctuation immediately after a skill phrase.
+        pattern = rf"(?<!\w){re.escape(skill.lower())}(?!\w)"
         if re.search(pattern, normalized):
             found.append(skill)
     return sorted(set(found))
