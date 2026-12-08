@@ -1,43 +1,49 @@
 # Hi, I'm Vishal Tiwari 👋
 
-### Aspiring AI & Robotics Engineer | Machine Learning | Software Development
+### Aspiring AI & Robotics Engineer | Python | Machine Learning | Software Development
 
-I'm an aspiring AI and Robotics Engineer with an intermediate programming background and a strong interest in building intelligent systems. I enjoy learning by building projects and exploring how software, machine learning, and robotics can solve practical problems.
+I'm an aspiring AI and Robotics Engineer with an intermediate programming background. I enjoy learning by building practical projects and exploring how software, machine learning, and robotics can solve real-world problems.
 
 ## About Me
 
 - 🤖 Interested in Artificial Intelligence, Machine Learning, Robotics, and Automation
-- 💻 Comfortable working with Python, JavaScript, C, and C++
+- 💻 Programming with Python, JavaScript, C, and C++
 - 🌐 Familiar with HTML and CSS
-- 🧠 Exploring intelligent assistants and practical AI applications
+- 🧠 Building a foundation in intelligent systems and applied machine learning
 - 🎯 Working toward a career in AI and Robotics Engineering
 
-## Technical Skills
+## Tech Stack
 
-**Programming:** Python · JavaScript · C · C++
+**Languages:** Python · JavaScript · C · C++ · HTML · CSS
 
-**Web:** HTML · CSS
+**Areas I'm exploring:** Machine Learning · AI Applications · Robotics · Automation · Computer Vision
 
-**Areas of Interest:** Machine Learning · Artificial Intelligence · Robotics · Automation · Intelligent Systems
+## Featured Work
 
-## Featured Project
+| Project | What it demonstrates |
+|---|---|
+| [J.A.R.V.I.S. — Emergency AI Assistance](https://github.com/VishalTiwari2808/J.A.R.V.I.S-Emergency-AI-Assistance.) | My AI-assistance project; see its repository for the current implementation and documentation |
+| [Perceptron: AND Gate](projects/perceptron-and-gate/) | A from-scratch machine-learning exercise using Python |
+| [Rule-Based Python Assistant](projects/rule-based-python-assistant/) | A small interactive command-line assistant built with Python |
 
-### [J.A.R.V.I.S – Emergency AI Assistance](https://github.com/VishalTiwari2808/J.A.R.V.I.S-Emergency-AI-Assistance.)
+## Blog & Learning Notes
 
-An AI-assistance project that I'm developing and documenting as part of my journey into intelligent applications.
+- [Learning My First Perceptron: Teaching Python the AND Gate](blog/learning-my-first-perceptron.md)
 
-## Currently Learning
+I use these notes to document concepts, experiments, lessons learned, and ideas for future projects.
 
-- Machine learning concepts and practical applications
-- Computer vision
-- Robotics fundamentals
-- Intelligent systems and automation
-- Embedded programming and autonomous technologies
+## Current Learning Goals
 
-## Connect
+- Strengthen machine-learning fundamentals through hands-on experiments
+- Explore computer vision and neural networks
+- Learn robotics fundamentals and embedded programming
+- Build practical automation and intelligent-system projects
+- Improve software engineering, testing, and documentation skills
+
+## Let's Connect
 
 - GitHub: [@VishalTiwari2808](https://github.com/VishalTiwari2808)
 
 ---
 
-*Learning, building, and improving one project at a time.* 🚀
+*Learning, building, documenting, and improving one project at a time.* 🚀
